@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#223d35"><meta name="description" content="Dona Norma: Detecção e Organização de Normativos e Alertas. Vigilância normativa conectada à memória da instituição.">
+<title>Dona Norma — O aviso é pessoal.</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23223d35'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia' font-size='32' fill='%23f8f5ed'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="./styles.css"><script src="./app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+<a class="brand" href="#inicio" aria-label="Dona Norma, início"><span class="brand-mark" aria-hidden="true">N.</span><span>Dona Norma<small>INTELIGÊNCIA INSTITUCIONAL</small></span></a>
+<nav aria-label="Navegação principal"><a href="#radar">Experimentar</a><a href="#memoria">A ideia</a><a href="#desenvolvimento">Desenvolvimento</a></nav>
+<a class="header-link" href="https://github.com/souzafcb/dona-norma">Ver no GitHub</a>
+</header>
+<main id="conteudo">
+<section class="hero wrap" id="inicio" aria-labelledby="titulo">
+<div class="hero-copy">
+<p class="eyebrow"><span class="dot"></span> CÉREBRO COGNITIVO INSTITUCIONAL / 01</p>
+<h1 id="titulo">A novidade é oficial.<br><em>O aviso é pessoal.</em></h1>
+<p class="lead">A norma muda. A instituição precisa saber <strong>o que mudou, por que importa e quem precisa agir.</strong></p>
+<p class="hero-description">A Dona Norma conecta publicações às atividades de cada área, com fonte, contexto e memória do que foi decidido.</p>
+<div class="hero-actions"><a class="button primary" href="#radar">Explorar a demonstração</a><a class="text-link" href="#memoria">Conheça a proposta</a></div>
+<p class="demo-caption">Protótipo interativo · exemplos fictícios · sem monitoramento ativo</p>
+</div>
+<div class="hero-visual" aria-label="Conceito: uma publicação é relacionada às atividades da instituição e encaminhada para uma área responsável">
+<div class="visual-top"><span>DA PUBLICAÇÃO AO CONTEXTO</span><span class="folio">DN / 001</span></div>
+<div class="paper"><span class="paper-category">PUBLICAÇÃO · EXEMPLO ILUSTRATIVO</span><div class="paper-title">Uma mudança.<br>Várias perguntas.</div><div class="paper-lines" aria-hidden="true"><i></i><i></i><i></i></div><div class="paper-footer"><span>Fonte + versão + data</span><span class="seal">N.</span></div></div>
+<div class="connector" aria-hidden="true"></div><div class="context-node"><span class="node-icon" aria-hidden="true">◎</span><span><strong>Memória da instituição</strong><small>Atividades · competências · decisões</small></span></div><div class="connector short" aria-hidden="true"></div>
+<div class="area-nodes"><span>Compras</span><span class="selected">Qualidade</span><span>Gestão de pessoas</span></div>
+<div class="visual-bottom"><span class="dot"></span><span>O contexto dá endereço à informação.</span></div>
+</div>
+</section>
+<div class="statement-band"><div class="wrap"><p><strong>DONA</strong> — Detecção e Organização de Normativos e Alertas.</p><span>Uma iniciativa Labor.IA</span></div></div>
+<section class="section wrap" id="radar" aria-labelledby="radar-titulo">
+<div class="section-heading"><div><p class="eyebrow">EXPERIMENTE O CONCEITO</p><h2 id="radar-titulo">O radar da sua instituição.</h2></div><p>Selecione uma área e abra um alerta. Veja como a publicação ganha contexto antes de chegar à equipe.</p></div>
+<div class="demo-notice"><span class="notice-icon" aria-hidden="true">i</span><p><strong>Ambiente de demonstração.</strong> Todos os eventos e trechos abaixo são fictícios. Nenhuma fonte está conectada e nenhum aviso é enviado. As marcações de revisão duram apenas nesta página.</p></div>
+<noscript><p class="demo-notice">Ative o JavaScript para explorar os alertas de demonstração. A proposta e o estágio do projeto estão descritos abaixo.</p></noscript>
+<div class="workspace">
+<div class="workspace-header"><div><span class="workspace-icon" aria-hidden="true">N.</span><span><strong>Instituição de exemplo</strong><small>Radar normativo / cenário demonstrativo</small></span></div><span class="status-label"><span class="dot"></span> DEMONSTRAÇÃO</span></div>
+<div class="filters"><div class="area-tabs" role="group" aria-label="Filtrar por área"><button type="button" class="area-tab active" data-area="todas" aria-pressed="true">Todas as áreas</button><button type="button" class="area-tab" data-area="compras" aria-pressed="false">Compras</button><button type="button" class="area-tab" data-area="qualidade" aria-pressed="false">Qualidade</button><button type="button" class="area-tab" data-area="pessoas" aria-pressed="false">Gestão de pessoas</button></div>
+<div class="filter-fields"><label for="busca"><span>Buscar nos exemplos</span><input type="search" id="busca" placeholder="Tema, atividade ou descritor…" autocomplete="off"></label><label for="tipo"><span>Tipo de evento</span><select id="tipo"><option value="todos">Todos os tipos</option><option value="alteracao">Alteração normativa</option><option value="consulta">Consulta pública</option><option value="retificacao">Retificação</option></select></label></div></div>
+<div class="workspace-meta"><span id="result-count" role="status" aria-live="polite"></span><button class="reset-button" type="button" id="limpar">Limpar filtros</button></div>
+<div class="radar-grid"><div class="event-list" id="event-list" aria-label="Alertas demonstrativos"></div><article class="event-detail" id="event-detail" aria-labelledby="detail-title" aria-live="polite"></article></div>
+<div class="workspace-footer"><span>Fontes reais: não conectadas</span><span>Aplicabilidade: sujeita à avaliação da área responsável</span></div>
+</div>
+</section>
+<section class="memory-section" id="memoria" aria-labelledby="memoria-titulo"><div class="wrap memory-layout"><div class="memory-intro"><p class="eyebrow">O QUE TORNA O AVISO PESSOAL</p><h2 id="memoria-titulo">Antes de acompanhar normas,<br><em>conhecer a instituição.</em></h2><p>O ponto de partida é um raio X das áreas, atividades e responsabilidades. A lista inicial de normativos ajuda a orientar a busca; o contexto explica a relevância.</p><p class="memory-note">O Cérebro Cognitivo Institucional conecta dados, processos e resultados. A Dona Norma é uma aplicação dessa visão.</p></div>
+<ol class="memory-steps"><li><span class="step-number">01</span><div><h3>Quem faz o quê</h3><p>Competências, processos, responsáveis e descritores de interesse, revisados por quem conhece a instituição.</p></div></li><li><span class="step-number">02</span><div><h3>O que mudou e de onde veio</h3><p>Publicação original, trechos, versões e datas. Consulta pública e proposta permanecem distintas de norma publicada.</p></div></li><li><span class="step-number">03</span><div><h3>Por que isso interessa aqui</h3><p>A relação entre o evento e uma atividade fica explícita, com evidências e dúvidas que precisam de validação.</p></div></li><li><span class="step-number">04</span><div><h3>O que a instituição decidiu</h3><p>Revisão, encaminhamento e justificativa formam uma memória consultável para os próximos casos.</p></div></li></ol>
+</div></section>
+<section class="section wrap" id="desenvolvimento" aria-labelledby="dev-titulo"><div class="section-heading"><div><p class="eyebrow">CONSTRUÇÃO ABERTA</p><h2 id="dev-titulo">Um piloto com escopo claro.</h2></div><p>Começar por uma instituição, poucas áreas e fontes delimitadas. Medir a utilidade de cada aviso antes de ampliar a cobertura.</p></div>
+<div class="roadmap"><article><span class="phase current">DISPONÍVEL AGORA</span><h3>Explorar a experiência</h3><p>Página pública, radar com filtros e exemplos explicados. Código disponível no GitHub para evolução do projeto.</p><span class="phase-number" aria-hidden="true">01</span></article><article><span class="phase">PRÓXIMA ETAPA</span><h3>Conectar um piloto</h3><p>Cadastro institucional, fontes oficiais selecionadas, histórico de versões e revisão humana dos primeiros alertas.</p><span class="phase-number" aria-hidden="true">02</span></article><article><span class="phase">EVOLUÇÃO PLANEJADA</span><h3>Operar com rastreabilidade</h3><p>Coleta agendada, encaminhamentos autorizados, registro de decisões e indicadores de cobertura e falhas.</p><span class="phase-number" aria-hidden="true">03</span></article></div>
+<div class="principles"><h3>Cada aviso precisa responder:</h3><div><span>Qual é a fonte?</span><span>Qual atividade foi relacionada?</span><span>O que ainda precisa ser confirmado?</span><span>Quem revisou?</span></div></div></section>
+<section class="community wrap" aria-labelledby="comunidade-titulo"><div><p class="eyebrow">GENSPARK PARA ADMINISTRAÇÃO PÚBLICA</p><h2 id="comunidade-titulo">Qual mudança a sua área<br>não pode deixar passar?</h2><p>Compartilhe uma atividade, uma fonte difícil de acompanhar ou um caso em que faltou contexto. São essas situações que orientam a construção da Dona Norma.</p></div><div class="community-actions"><a class="button cream" href="https://www.gensparkcommunity.com/Genspark-para-Administracao-Publica">Participar da discussão</a><a href="https://github.com/souzafcb/dona-norma/issues" class="light-link">Sugerir uma melhoria no GitHub</a></div></section>
+</main><footer class="site-footer wrap"><div class="footer-brand"><strong>Dona Norma<span> / Labor.IA</span></strong><p>Felipe Brito · Cérebro Cognitivo Institucional</p></div><p>Com a fonte na mão.<br>Com o contexto explicado.</p><a href="https://github.com/souzafcb/dona-norma">Código e documentação</a></footer>
+</body></html>
